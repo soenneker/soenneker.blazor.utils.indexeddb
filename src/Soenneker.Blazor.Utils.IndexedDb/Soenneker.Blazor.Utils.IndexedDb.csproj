@@ -45,10 +45,10 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Blazor.Utils.ModuleImport" Version="11.0.1958" />
-        <PackageReference Include="Soenneker.Utils.Json" Version="11.0.2817" />
+        <PackageReference Include="Soenneker.Blazor.Utils.ModuleImport" Version="11.0.1959" />
+        <PackageReference Include="Soenneker.Utils.Json" Version="11.0.2819" />
     </ItemGroup>
     <ItemGroup>
-        <PackageReference Include="Soenneker.Gen.Web.Minifier" Version="11.0.111" PrivateAssets="all" />
+        <PackageReference Include="Soenneker.Gen.Web.Minifier" Version="11.0.113" PrivateAssets="all" />
     </ItemGroup>
 </Project>
