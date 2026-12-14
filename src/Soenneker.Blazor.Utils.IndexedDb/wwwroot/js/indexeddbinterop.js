@@ -160,9 +160,12 @@ indexedDbInterop = {
             const store = transaction.objectStore(storeName);
             const values = await requestToPromise(store.getAll());
 
-            return Array.isArray(values)
-                ? values.map(value => typeof value === "string" ? value : JSON.stringify(value))
-                : [];
+            if (!Array.isArray(values)) return [];
+
+            for (let i = 0; i < values.length; i++) {
+                if (typeof values[i] !== "string") values[i] = JSON.stringify(values[i]);
+            }
+            return values;
         } finally {
             database.close();
         }
@@ -264,7 +267,12 @@ indexedDbInterop = {
             const store = transaction.objectStore(storeName);
             const keys = await requestToPromise(store.getAllKeys());
 
-            return Array.isArray(keys) ? keys.map(key => String(key)) : [];
+            if (!Array.isArray(keys)) return [];
+
+            for (let i = 0; i < keys.length; i++) {
+                keys[i] = String(keys[i]);
+            }
+            return keys;
         } finally {
             database.close();
         }

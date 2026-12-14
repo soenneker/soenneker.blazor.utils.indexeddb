@@ -1,7 +1,6 @@
 using System.Text.Json.Serialization.Metadata;
 using System;
 using System.Collections.Generic;
-using System.Linq;
 using System.Runtime.CompilerServices;
 using System.Threading;
 using System.Threading.Tasks;
@@ -69,8 +68,7 @@ public sealed class IndexedDbUtil : IIndexedDbUtil
             return [];
 
         if (typeof(T) == typeof(string))
-            return values.Select(static value => (T)(object)value)
-                         .ToList();
+            return (IReadOnlyList<T>)(object)values;
 
         var result = new List<T>(values.Count);
 
