@@ -46,8 +46,8 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Blazor.Utils.ModuleImport" Version="11.0.1966" />
-        <PackageReference Include="Soenneker.Utils.Json" Version="11.0.2856" />
+        <PackageReference Include="Soenneker.Blazor.Utils.ModuleImport" Version="11.0.1968" />
+        <PackageReference Include="Soenneker.Utils.Json" Version="11.0.2859" />
     </ItemGroup>
     <ItemGroup>
         <PackageReference Include="Soenneker.Gen.Web.Minifier" Version="11.0.156" PrivateAssets="all" />
