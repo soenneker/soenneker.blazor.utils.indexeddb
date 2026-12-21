@@ -72,8 +72,9 @@ public sealed class IndexedDbUtil : IIndexedDbUtil
 
         var result = new List<T>(values.Count);
 
-        foreach (string value in values)
+        for (int i = 0; i < values.Count; i++)
         {
+            string value = values[i];
             if (string.IsNullOrWhiteSpace(value))
                 continue;
 
